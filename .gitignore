@@ -3,3 +3,4 @@ split.sh
 rubish/
 *.backup
 
+app/*.sh
