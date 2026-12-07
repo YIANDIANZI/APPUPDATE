@@ -1,0 +1,10 @@
+com.yian.video.dahua,DHClient_03.68.ipc2,http://654321,3[000,016]
+com.yian.set,Set_02.92.ipc2,http://123456,3[000,001]
+com.yian.hik,HIK_03.87.ipc2,http://123456,3[000,020]
+com.yian.superipc,SuperIPC_03.80.ipc2,http://123456,3[000,007]
+com.yian.nettools,NetTools_02.57.ipc2,http://123456,3[000,002]
+com.yian.video.tianshitong,TianShiTong_03.23.ipc2,http://123456,3[000,017]
+com.yian.video.uniview,Uniview_03.19.ipc2,http://123456,3[000,003]
+com.yian.video.tplink,TpLink_03.08.ipc2,http://123456,3[000,003]
+com.yian.video.xmeyeclient,XMEyeClient_03.08.ipc2,http://123456
+com.yian.video.zhongweishiji,zhongweishiji_03.06.ipc2,http://123456,3[000,002]
